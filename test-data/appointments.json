@@ -1,0 +1,34 @@
+[
+  {
+    "caseId": "TC01",
+    "description": "Hongkong - Medicaid - Readmission Yes",
+    "facility": "Hongkong CURA Healthcare Center",
+    "readmission": true,
+    "program": "Medicaid",
+    "comment": "Booking Hongkong Medicaid"
+  },
+  {
+    "caseId": "TC02",
+    "description": "Tokyo - Medicare - Readmission No",
+    "facility": "Tokyo CURA Healthcare Center",
+    "readmission": false,
+    "program": "Medicare",
+    "comment": "Booking Tokyo Medicare"
+  },
+  {
+    "caseId": "TC03",
+    "description": "Seoul - None - Readmission Yes",
+    "facility": "Seoul CURA Healthcare Center",
+    "readmission": true,
+    "program": "None",
+    "comment": "Booking Seoul None"
+  },
+  {
+    "caseId": "TC04_EXTRA",
+    "description": "Tokyo - None - Readmission No - Empty Comment",
+    "facility": "Tokyo CURA Healthcare Center",
+    "readmission": false,
+    "program": "None",
+    "comment": ""
+  }
+]
